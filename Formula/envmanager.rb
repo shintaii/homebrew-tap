@@ -1,8 +1,8 @@
 class Envmanager < Formula
   desc "CLI for EnvManager - secure environment variable management"
   homepage "https://envmanager.dev"
-  url "https://registry.npmjs.org/@envmanager-cli/cli/-/cli-0.12.0.tgz"
-  sha256 "d044612945d5494a639c49f49ea3877ecc2f211b327fb24f2fe506e8557eedaf"
+  url "https://registry.npmjs.org/@envmanager-cli/cli/-/cli-0.12.1.tgz"
+  sha256 "14ead59fc91ea7bb1f5fbcfa95d4f5c1b4cd4b4ac1be4004573ff95d4b2c2d89"
   license "SEE LICENSE IN LICENSE"
 
   depends_on "node"
